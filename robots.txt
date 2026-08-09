@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://news-e66puk.nuansa138win.cfd/sitemap.xml
